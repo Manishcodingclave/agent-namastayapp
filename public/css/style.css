@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+
+.site-header {
+    background: #0b6faf;
+    color: #fff;
+}
+
+.site-header .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav a {
+    color: #e9f4ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    padding: 2rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.site-footer {
+    background: #0b6faf;
+    color: #fff;
+    text-align: center;
+}
